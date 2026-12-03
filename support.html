@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CallMemo Support</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="./">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+<h1>Support</h1>
+<p class="meta">CallMemo: Live Meeting Notes for macOS</p>
+<h2>Contact</h2>
+<p>To report a problem or ask a question, <a href="https://github.com/sonnyphamcodelink/callmemo-site/issues">open an issue on GitHub</a>. Please include your macOS version, the transcription engine you use (on-device or cloud), and the steps that led to the problem.</p>
+<h2>Getting started</h2>
+<p>On first launch, choose how to transcribe. <em>Local (on this Mac)</em> downloads an open-source Whisper model once and then works offline. <em>Cloud</em> uses your own API key from a speech provider such as Groq. You can change this later in Settings.</p>
+<p>Press <em>Listen</em> to start captioning. CallMemo asks for Microphone access to caption your voice, and for Screen &amp; System Audio Recording access to caption the other people in the call. Only audio is used; your screen is never recorded.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Why are only my own captions showing?</strong> Grant Screen &amp; System Audio Recording access in System Settings → Privacy &amp; Security, then restart listening. Without it, CallMemo can only hear your microphone.</p>
+<p><strong>How do I get summaries and answers?</strong> Add an API key for an AI provider (Groq, Anthropic Claude, Qwen, or any OpenAI-compatible endpoint) in Settings. Keys are stored in your macOS Keychain.</p>
+<p><strong>Can I give the AI my own notes or documents?</strong> Yes. Each meeting has References: add quick notes or import PDF, Markdown or text files, and switch on only the ones the AI should use.</p>
+<p><strong>Is my audio recorded?</strong> No. Audio is processed in memory to make captions and is never saved to disk.</p>
+<p><strong>Where are my meetings stored?</strong> Only on your Mac, inside the app's sandbox container. Nothing is synced to the developer.</p>
+<p><strong>How do I export a transcript?</strong> Open the meeting and use Export to save the transcript as a JSON file anywhere you choose.</p>
+</main></body></html>
